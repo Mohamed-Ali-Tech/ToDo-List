@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="styles.css" />
+    <title>ToDoList</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="todo-list">
+          <div class="title">
+            <div class="titleLogo">
+              <h2>ToDo List</h2>
+              <img src="image.png" alt="ToDoList" />
+            </div>
+            <h3 id="checkTask"></h3>
+          </div>
+
+          <div class="row">
+            <input
+              type="text"
+              id="input-task"
+              maxlength="25"
+              placeholder="Entre a task"
+            />
+            <button id="btn">Add</button>
+          </div>
+
+          <ul id="task-list"></ul>
+          <button class="disable deleting" id="deletAll-btn">Delet All</button>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="DefiningElements.js"></script>
+  <script src="addNewTask.js"></script>
+  <script src="LoadPage.js"></script>
+  <script src="dragDrop.js"></script>
+  <script src="main.js"></script>
+  <script src="deleteSingleTask.js"></script>
+  <script src="EntrerBtn.js"></script>
+  <script src="markAsDone.js"></script>
+  <script src="deleteAll.js"></script>
+  <script src="localStorage.js"></script>
+  <script src="taskCounter.js"></script>
+</html>
